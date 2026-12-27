@@ -1,0 +1,6 @@
+# pasta de trabalho: zips do INEP, histogramas de trabalho (não publicáveis) e temporários
+trabalho/
+*.zip
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,2428 @@
+{
+  "2018": {
+    "CN:447": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:448": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:449": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:450": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:463": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:467": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:487": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:488": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:489": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:490": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:451": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:452": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:453": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:454": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:464": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:468": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:491": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:492": {
+      "label": "Amarelo (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:493": {
+      "label": "Branco (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:494": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:455": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:456": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:457": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:458": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:465": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:469": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:495": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:496": {
+      "label": "Amarelo (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:497": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:498": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:459": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:460": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:461": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:462": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:466": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:470": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:499": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:500": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:501": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:502": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    }
+  },
+  "2019": {
+    "CN:503": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:504": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:505": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:506": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:519": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:523": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:543": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:544": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:545": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:546": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:507": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:508": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:509": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:510": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:520": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:524": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:547": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:548": {
+      "label": "Amarelo (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:549": {
+      "label": "Branco (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:550": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:564": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "LC:511": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:512": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:513": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:514": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:521": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:525": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:551": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:552": {
+      "label": "Amarelo (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:553": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:554": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:565": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "MT:515": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:516": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:517": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:518": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:522": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:526": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:555": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:556": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:557": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:558": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    }
+  },
+  "2020": {
+    "CN:597": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:598": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:599": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:600": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:601": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CN:602": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CN:604": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:605": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:677": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:678": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:679": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:680": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:684": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "CN:699": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:700": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:701": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:702": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:567": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:568": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:569": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:570": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:571": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CH:572": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CH:574": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:575": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:647": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:648": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:649": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:650": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:654": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "CH:687": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:688": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:689": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:690": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:577": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:578": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:579": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:580": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:581": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "LC:582": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "LC:584": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:585": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:657": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:658": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:659": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:660": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:664": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "LC:691": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:692": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:693": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:694": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:587": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:588": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:589": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:590": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:591": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "MT:592": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "MT:594": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:595": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:667": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:668": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:669": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:670": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:674": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "MT:695": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:696": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:697": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:698": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    }
+  },
+  "2021": {
+    "CN:909": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:910": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:911": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:912": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:915": {
+      "label": "Laranja - Braille",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "CN:916": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:917": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:989": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:990": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:991": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:992": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:996": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "CN:1011": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1012": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1013": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1014": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1045": {
+      "label": "Azul (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CN:1046": {
+      "label": "Amarela (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CN:1047": {
+      "label": "Cinza (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CN:1048": {
+      "label": "Rosa (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CN:1052": {
+      "label": "Laranja - Adaptada Ledor (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "ledor"
+    },
+    "CH:879": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:880": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:881": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:882": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:885": {
+      "label": "Laranja - Braille",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "CH:886": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:887": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:959": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:960": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:961": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:962": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:966": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "CH:999": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1000": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1001": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1002": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1015": {
+      "label": "Azul (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CH:1016": {
+      "label": "Amarela (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CH:1017": {
+      "label": "Branca (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CH:1018": {
+      "label": "Rosa (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "CH:1022": {
+      "label": "Laranja - Adaptada Ledor (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "ledor"
+    },
+    "LC:889": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:890": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:891": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:892": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:895": {
+      "label": "Laranja - Braille",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "LC:896": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:897": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:969": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:970": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:971": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:972": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:976": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "LC:1003": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1004": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1005": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1006": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1025": {
+      "label": "Azul (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "LC:1026": {
+      "label": "Amarela (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "LC:1027": {
+      "label": "Rosa (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "LC:1028": {
+      "label": "Branca (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "LC:1032": {
+      "label": "Laranja - Adaptada Ledor (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "ledor"
+    },
+    "MT:899": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:900": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:901": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:902": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:905": {
+      "label": "Laranja - Braille",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "MT:906": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:907": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:979": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:980": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:981": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:982": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:986": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "MT:1007": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1008": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1009": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1010": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1035": {
+      "label": "Azul (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "MT:1036": {
+      "label": "Amarela (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "MT:1037": {
+      "label": "Cinza (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "MT:1038": {
+      "label": "Rosa (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "standard"
+    },
+    "MT:1042": {
+      "label": "Laranja - Adaptada Ledor (Segunda oportunidade)",
+      "application": "second_opportunity",
+      "modality": "ledor"
+    }
+  },
+  "2022": {
+    "CN:1085": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1086": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1087": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1088": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1092": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:1093": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:1165": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1166": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1167": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1168": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1187": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1188": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1189": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CN:1190": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1055": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1056": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1057": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1058": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1062": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:1063": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:1135": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1136": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1137": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1138": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1175": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1176": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1177": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "CH:1178": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1065": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1066": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1067": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1068": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1072": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:1073": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:1145": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1146": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1147": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1148": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1179": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1180": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1181": {
+      "label": "Branca (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "LC:1182": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1075": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1076": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1077": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1078": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1082": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:1083": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:1155": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1156": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1157": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1158": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1183": {
+      "label": "Azul (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1184": {
+      "label": "Amarela (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1185": {
+      "label": "Rosa (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    },
+    "MT:1186": {
+      "label": "Cinza (Digital)",
+      "application": "digital",
+      "modality": "standard"
+    }
+  },
+  "2023": {
+    "CN:1221": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1222": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1223": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1224": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1225": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CN:1226": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CN:1227": {
+      "label": "Laranja - Braile",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "CN:1228": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:1229": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:1301": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1302": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1303": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1304": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1191": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1192": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1193": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1194": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1195": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CH:1196": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CH:1197": {
+      "label": "Laranja - Braile",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "CH:1198": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:1199": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:1271": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1272": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1273": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1274": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1201": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1202": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1203": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1204": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1205": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "LC:1206": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "LC:1207": {
+      "label": "Laranja - Braile",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "LC:1208": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:1209": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:1281": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1282": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1283": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1284": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1211": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1212": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1213": {
+      "label": "Rosa",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1214": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1215": {
+      "label": "Rosa - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "MT:1216": {
+      "label": "Rosa - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "MT:1217": {
+      "label": "Laranja - Braile",
+      "application": "regular",
+      "modality": "braille"
+    },
+    "MT:1218": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:1219": {
+      "label": "Verde - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:1291": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1292": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1293": {
+      "label": "Rosa (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1294": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    }
+  },
+  "2024": {
+    "CN:1419": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1420": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1421": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1422": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1423": {
+      "label": "Verde - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CN:1424": {
+      "label": "Verde - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CN:1426": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:1427": {
+      "label": "Roxa - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:1428": {
+      "label": "Roxa - Videoprova - Libras - Ampliada",
+      "application": "regular",
+      "modality": "libras+large"
+    },
+    "CN:1373": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1374": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1375": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1376": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1377": {
+      "label": "Verde - Ampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "large"
+    },
+    "CN:1378": {
+      "label": "Verde - Superampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "superlarge"
+    },
+    "CN:1380": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "CH:1383": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1384": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1385": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1386": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1387": {
+      "label": "Verde - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CH:1388": {
+      "label": "Verde - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CH:1390": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:1391": {
+      "label": "Roxa - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:1392": {
+      "label": "Roxa - Videoprova - Libras - Ampliada",
+      "application": "regular",
+      "modality": "libras+large"
+    },
+    "CH:1393": {
+      "label": "Roxa - Videoprova - Libras - Superampliada",
+      "application": "regular",
+      "modality": "libras+superlarge"
+    },
+    "CH:1343": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1344": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1345": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1346": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1347": {
+      "label": "Verde - Ampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "large"
+    },
+    "CH:1348": {
+      "label": "Verde - Superampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "superlarge"
+    },
+    "CH:1350": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "LC:1395": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1396": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1397": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1398": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1399": {
+      "label": "Verde - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "LC:1400": {
+      "label": "Verde - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "LC:1402": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:1403": {
+      "label": "Roxa - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:1404": {
+      "label": "Roxa - Videoprova - Libras - Ampliada",
+      "application": "regular",
+      "modality": "libras+large"
+    },
+    "LC:405": {
+      "label": "Roxa - Videoprova - Libras - Superampliada",
+      "application": "regular",
+      "modality": "libras+superlarge"
+    },
+    "LC:1353": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1354": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1355": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1356": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1357": {
+      "label": "Verde - Ampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "large"
+    },
+    "LC:1358": {
+      "label": "Verde - Superampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "superlarge"
+    },
+    "LC:1360": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    },
+    "MT:1407": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1408": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1409": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1410": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1411": {
+      "label": "Verde - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "MT:1412": {
+      "label": "Verde - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "MT:1414": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:1415": {
+      "label": "Roxa - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:1416": {
+      "label": "Roxa - Videoprova - Libras - Ampliada",
+      "application": "regular",
+      "modality": "libras+large"
+    },
+    "MT:1363": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1364": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1365": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1366": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1367": {
+      "label": "Verde - Ampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "large"
+    },
+    "MT:1368": {
+      "label": "Verde - Superampliada (Reaplicação)",
+      "application": "reapplication",
+      "modality": "superlarge"
+    },
+    "MT:1370": {
+      "label": "Laranja - Adaptada Ledor (Reaplicação)",
+      "application": "reapplication",
+      "modality": "ledor"
+    }
+  },
+  "2025": {
+    "CN:1483": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1484": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1485": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1486": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CN:1487": {
+      "label": "Laranja - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CN:1488": {
+      "label": "Laranja - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CN:1490": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CN:1491": {
+      "label": "Roxo - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CN:1498": {
+      "label": "Laranja - Atendimento Especializado",
+      "application": "regular",
+      "modality": "specialized"
+    },
+    "CN:1569": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1570": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1571": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1572": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CN:1619": {
+      "label": "Azul - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CN:1620": {
+      "label": "Amarela - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CN:1621": {
+      "label": "Verde - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CN:1622": {
+      "label": "Cinza - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CN:1623": {
+      "label": "Laranja - Ampliada - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "large"
+    },
+    "CN:1634": {
+      "label": "Laranja - Atendimento Especializado - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "specialized"
+    },
+    "CH:1447": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1448": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1449": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1450": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "CH:1451": {
+      "label": "Laranja - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "CH:1452": {
+      "label": "Laranja - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "CH:1454": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "CH:1455": {
+      "label": "Roxo - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "CH:1495": {
+      "label": "Laranja - Atendimento Especializado",
+      "application": "regular",
+      "modality": "specialized"
+    },
+    "CH:1539": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1541": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1542": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "CH:1583": {
+      "label": "Azul - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CH:1584": {
+      "label": "Amarela - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CH:1585": {
+      "label": "Branca - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CH:1586": {
+      "label": "Verde - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "CH:1587": {
+      "label": "Laranja - Ampliada - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "large"
+    },
+    "CH:1631": {
+      "label": "Laranja - Atendimento Especializado - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "specialized"
+    },
+    "LC:1459": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1460": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1461": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1462": {
+      "label": "Branca",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "LC:1463": {
+      "label": "Laranja - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "LC:1464": {
+      "label": "Laranja - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "LC:1466": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "LC:1467": {
+      "label": "Roxo - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "LC:1496": {
+      "label": "Laranja - Atendimento Especializado",
+      "application": "regular",
+      "modality": "specialized"
+    },
+    "LC:1549": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1551": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1552": {
+      "label": "Branca (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "LC:1595": {
+      "label": "Azul - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "LC:1596": {
+      "label": "Amarela - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "LC:1597": {
+      "label": "Verde - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "LC:1598": {
+      "label": "Branca - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "LC:1599": {
+      "label": "Laranja - Ampliada - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "large"
+    },
+    "LC:1632": {
+      "label": "Laranja - Atendimento Especializado - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "specialized"
+    },
+    "MT:1471": {
+      "label": "Azul",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1472": {
+      "label": "Amarela",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1473": {
+      "label": "Verde",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1474": {
+      "label": "Cinza",
+      "application": "regular",
+      "modality": "standard"
+    },
+    "MT:1475": {
+      "label": "Laranja - Ampliada",
+      "application": "regular",
+      "modality": "large"
+    },
+    "MT:1476": {
+      "label": "Laranja - Superampliada",
+      "application": "regular",
+      "modality": "superlarge"
+    },
+    "MT:1478": {
+      "label": "Laranja - Adaptada Ledor",
+      "application": "regular",
+      "modality": "ledor"
+    },
+    "MT:1479": {
+      "label": "Roxo - Videoprova - Libras",
+      "application": "regular",
+      "modality": "libras"
+    },
+    "MT:1497": {
+      "label": "Laranja - Atendimento Especializado",
+      "application": "regular",
+      "modality": "specialized"
+    },
+    "MT:1559": {
+      "label": "Azul (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1560": {
+      "label": "Amarela (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1561": {
+      "label": "Verde (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1562": {
+      "label": "Cinza (Reaplicação)",
+      "application": "reapplication",
+      "modality": "standard"
+    },
+    "MT:1607": {
+      "label": "Azul - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "MT:1608": {
+      "label": "Amarela - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "MT:1609": {
+      "label": "Verde - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "MT:1610": {
+      "label": "Cinza - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "standard"
+    },
+    "MT:1611": {
+      "label": "Laranja - Ampliada - BAM2",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "large"
+    },
+    "MT:1633": {
+      "label": "Laranja - Atendimento Especializado - BAM2 ",
+      "application": "BAM2_label_family_not_inferred_schedule",
+      "modality": "specialized"
+    }
+  }
+}

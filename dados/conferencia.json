@@ -1,0 +1,108 @@
+{
+ "anos": [
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "regra_publicacao": "contagens de 1 a 29 ficam vazias",
+ "hashes_conferem": [
+  {
+   "ano": 2018,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2019,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2020,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2021,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2022,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2023,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2024,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  },
+  {
+   "ano": 2025,
+   "resultados_ok": true,
+   "itens_ok": true,
+   "linhas_ok": true
+  }
+ ],
+ "tabela_reconstruida": {
+  "casas_iguais": 184,
+  "casas_total": 184,
+  "divergentes": [],
+  "por_tipo": {
+   "mediana_direta": 178,
+   "repete_vizinha": 2,
+   "extrapolada_T1": 4
+  }
+ },
+ "t1_nas_casas_repetidas": {
+  "CH/45": {
+   "tabela": 809.2,
+   "t1_daria": 830.7
+  },
+  "CN/0": {
+   "tabela": 362.7,
+   "t1_daria": 357.2
+  }
+ },
+ "supressao_complementar_no_total": [
+  "CH/43",
+  "CH/44",
+  "CN/40",
+  "CN/41",
+  "LC/41",
+  "MT/43"
+ ],
+ "area_ano_com_uma_unica_casa_suprimida": [
+  "LC/2023",
+  "LC/2024",
+  "CH/2018",
+  "CH/2019",
+  "CH/2020",
+  "CH/2022",
+  "CH/2025",
+  "CN/2018",
+  "CN/2020",
+  "CN/2021",
+  "CN/2023",
+  "CN/2024",
+  "MT/2018",
+  "MT/2019",
+  "MT/2022"
+ ]
+}

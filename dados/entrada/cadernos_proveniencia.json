@@ -1,0 +1,14 @@
+{
+  "dictionary_sha256": {
+    "2018": "18178e9fe4e7b81c574f83219878a342dbd89dca09f9b21be967a78d368384e5",
+    "2019": "9a0aea4b5ce6316541b8b76101fc81ae4efea78d435b02fc75d518448eb8a707",
+    "2020": "b7d8ff22bb029c241d2192205191d5393b832b49199de90adf2d637645356e04",
+    "2021": "faed27b63ae8bcb1bde20b3e8cefb6bd72374935881af2163077bdd3e539775b",
+    "2022": "b3b19a4250b60388022808679f40d7d8737d379c520883209117fcb0fd5a0fcf",
+    "2023": "1411ad89784f7f960dc1c1fc13b0d22eee696e2613cb762072665fa547ae6cf6",
+    "2024": "b53dc519e8150f8af85639b33d9bffb130fc02c28deaad30ee1356f1401ca2a6",
+    "2025": "f0c1ec0bb29e39ce3808bf237b77b298b81eb33244e2ea993c0ec3178f9fdc02"
+  },
+  "unresolved_booklet_labels": [],
+  "classification_rule": "application labels and modality composites fixed from official dictionary; unknown labels isolated; BAM2 is a label family, not inferred schedule"
+}

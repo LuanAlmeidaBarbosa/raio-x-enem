@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Se usar este estudo ou os dados agregados, cite-o assim e cite também o INEP como fonte original dos microdados."
+type: dataset
+title: "Raio-X do ENEM: quanto vale cada acerto, e com que margem de erro. Metodologia e dados agregados, ENEM 2018–2025"
+version: "1.0.0"
+date-released: "2026-12-27"
+authors:
+  - family-names: "Barbosa"
+    given-names: "Luan Almeida"
+    affiliation: "PGEeX — Passando a Guarda do ENEM"
+    website: "https://www.passandoaguardadoenem.com.br/raio-x"
+repository-code: "https://github.com/LuanAlmeidaBarbosa/raio-x-enem"
+url: "https://www.passandoaguardadoenem.com.br/raio-x"
+license: CC-BY-4.0
+abstract: >-
+  Estimativa da nota do ENEM a partir do número de acertos por área (mediana somada
+  das notas oficiais, ENEM regular 2018–2025), com medida do erro dentro e fora da
+  amostra (um ano de fora), faixas por número de acertos, o efeito do ano da prova
+  e todo o código para refazer as contas a partir dos microdados públicos do INEP.
+  Só dados agregados; contagens de 1 a 29 ficam vazias por cuidado.
+keywords:
+  - ENEM
+  - INEP
+  - TRI
+  - teoria de resposta ao item
+  - microdados
+  - educação
+  - Brasil
+references:
+  - type: data
+    title: "Microdados do ENEM 2018 a 2025"
+    authors:
+      - name: "Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP)"
+    url: "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    date-accessed: "2026-11-19"
